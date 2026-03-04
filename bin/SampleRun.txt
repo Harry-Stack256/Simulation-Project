@@ -1,0 +1,239 @@
+Programmer: Harrison Mount
+Course: COSC 311, Winter '26
+Project: 2
+Due date: 3-9-26
+
+Give the length of the Simulation: 
+50
+Enter the average time between dial-in attempts: 
+0.2
+Enter the average connection time: 
+3
+Enter the number of modems: 
+5
+Enter the size of the waiting queue, -1 for an infinite queue: 
+10
+Customer 1017 was denied at time unit 4
+Customer 1029 was denied at time unit 5
+Customer 1028 was denied at time unit 5
+Customer 1027 was denied at time unit 5
+Customer 1026 was denied at time unit 5
+Customer 1025 was denied at time unit 5
+Customer 1024 was denied at time unit 5
+Customer 1023 was denied at time unit 5
+Customer 1022 was denied at time unit 5
+Customer 1021 was denied at time unit 5
+Customer 1032 was denied at time unit 6
+Customer 1031 was denied at time unit 6
+Customer 1030 was denied at time unit 6
+Customer 1039 was denied at time unit 7
+Customer 1038 was denied at time unit 7
+Customer 1037 was denied at time unit 7
+Customer 1036 was denied at time unit 7
+Customer 1035 was denied at time unit 7
+Customer 1042 was denied at time unit 8
+Customer 1041 was denied at time unit 8
+Customer 1048 was denied at time unit 9
+Customer 1047 was denied at time unit 9
+Customer 1046 was denied at time unit 9
+Customer 1045 was denied at time unit 9
+Customer 1044 was denied at time unit 9
+Customer 1043 was denied at time unit 9
+Customer 1050 was denied at time unit 10
+Customer 1049 was denied at time unit 10
+Customer 1063 was denied at time unit 11
+Customer 1062 was denied at time unit 11
+Customer 1061 was denied at time unit 11
+Customer 1060 was denied at time unit 11
+Customer 1059 was denied at time unit 11
+Customer 1058 was denied at time unit 11
+Customer 1057 was denied at time unit 11
+Customer 1056 was denied at time unit 11
+Customer 1067 was denied at time unit 12
+Customer 1066 was denied at time unit 12
+Customer 1065 was denied at time unit 12
+Customer 1073 was denied at time unit 13
+Customer 1072 was denied at time unit 13
+Customer 1071 was denied at time unit 13
+Customer 1070 was denied at time unit 13
+Customer 1069 was denied at time unit 13
+Customer 1076 was denied at time unit 14
+Customer 1075 was denied at time unit 14
+Customer 1074 was denied at time unit 14
+Customer 1082 was denied at time unit 15
+Customer 1081 was denied at time unit 15
+Customer 1092 was denied at time unit 16
+Customer 1091 was denied at time unit 16
+Customer 1090 was denied at time unit 16
+Customer 1089 was denied at time unit 16
+Customer 1088 was denied at time unit 16
+Customer 1087 was denied at time unit 16
+Customer 1086 was denied at time unit 16
+Customer 1085 was denied at time unit 16
+Customer 1084 was denied at time unit 16
+Customer 1096 was denied at time unit 17
+Customer 1095 was denied at time unit 17
+Customer 1101 was denied at time unit 18
+Customer 1100 was denied at time unit 18
+Customer 1113 was denied at time unit 19
+Customer 1112 was denied at time unit 19
+Customer 1111 was denied at time unit 19
+Customer 1110 was denied at time unit 19
+Customer 1109 was denied at time unit 19
+Customer 1108 was denied at time unit 19
+Customer 1107 was denied at time unit 19
+Customer 1106 was denied at time unit 19
+Customer 1105 was denied at time unit 19
+Customer 1116 was denied at time unit 20
+Customer 1115 was denied at time unit 20
+Customer 1123 was denied at time unit 21
+Customer 1122 was denied at time unit 21
+Customer 1121 was denied at time unit 21
+Customer 1120 was denied at time unit 21
+Customer 1119 was denied at time unit 21
+Customer 1118 was denied at time unit 21
+Customer 1125 was denied at time unit 22
+Customer 1129 was denied at time unit 23
+Customer 1128 was denied at time unit 23
+Customer 1127 was denied at time unit 23
+Customer 1137 was denied at time unit 24
+Customer 1136 was denied at time unit 24
+Customer 1135 was denied at time unit 24
+Customer 1134 was denied at time unit 24
+Customer 1133 was denied at time unit 24
+Customer 1132 was denied at time unit 24
+Customer 1131 was denied at time unit 24
+Customer 1141 was denied at time unit 25
+Customer 1140 was denied at time unit 25
+Customer 1139 was denied at time unit 25
+Customer 1138 was denied at time unit 25
+Customer 1148 was denied at time unit 27
+Customer 1147 was denied at time unit 27
+Customer 1146 was denied at time unit 27
+Customer 1145 was denied at time unit 27
+Customer 1153 was denied at time unit 28
+Customer 1152 was denied at time unit 28
+Customer 1156 was denied at time unit 29
+Customer 1164 was denied at time unit 30
+Customer 1163 was denied at time unit 30
+Customer 1162 was denied at time unit 30
+Customer 1161 was denied at time unit 30
+Customer 1160 was denied at time unit 30
+Customer 1159 was denied at time unit 30
+Customer 1165 was denied at time unit 32
+Customer 1173 was denied at time unit 33
+Customer 1172 was denied at time unit 33
+Customer 1171 was denied at time unit 33
+Customer 1176 was denied at time unit 34
+Customer 1175 was denied at time unit 34
+Customer 1174 was denied at time unit 34
+Customer 1183 was denied at time unit 35
+Customer 1182 was denied at time unit 35
+Customer 1181 was denied at time unit 35
+Customer 1180 was denied at time unit 35
+Customer 1179 was denied at time unit 35
+Customer 1178 was denied at time unit 35
+Customer 1177 was denied at time unit 35
+Customer 1192 was denied at time unit 39
+Customer 1200 was denied at time unit 40
+Customer 1199 was denied at time unit 40
+Customer 1198 was denied at time unit 40
+Customer 1197 was denied at time unit 40
+Customer 1207 was denied at time unit 41
+Customer 1206 was denied at time unit 41
+Customer 1205 was denied at time unit 41
+Customer 1204 was denied at time unit 41
+Customer 1203 was denied at time unit 41
+Customer 1216 was denied at time unit 42
+Customer 1215 was denied at time unit 42
+Customer 1214 was denied at time unit 42
+Customer 1213 was denied at time unit 42
+Customer 1212 was denied at time unit 42
+Customer 1211 was denied at time unit 42
+Customer 1210 was denied at time unit 42
+Customer 1221 was denied at time unit 43
+Customer 1220 was denied at time unit 43
+Customer 1219 was denied at time unit 43
+Customer 1218 was denied at time unit 43
+Customer 1226 was denied at time unit 44
+Customer 1225 was denied at time unit 44
+Customer 1224 was denied at time unit 44
+Customer 1229 was denied at time unit 45
+Customer 1228 was denied at time unit 45
+Customer 1233 was denied at time unit 46
+Customer 1232 was denied at time unit 46
+Customer 1242 was denied at time unit 47
+Customer 1241 was denied at time unit 47
+Customer 1240 was denied at time unit 47
+Customer 1239 was denied at time unit 47
+Customer 1238 was denied at time unit 47
+Customer 1237 was denied at time unit 47
+Customer 1236 was denied at time unit 47
+Customer 1245 was denied at time unit 48
+Customer 1244 was denied at time unit 48
+Customer 1251 was denied at time unit 49
+Customer 1250 was denied at time unit 49
+Customer 1249 was denied at time unit 49
+Customer 1248 was denied at time unit 49
+Number of customers left in the waiting queue= 10
+Percentage of time modems were busy 99.60
+Average wait time = 5.67
+Run simulation again, yes (or no)?: yes
+Give the length of the Simulation: 
+50
+Enter the average time between dial-in attempts: 
+0.5
+Enter the average connection time: 
+3
+Enter the number of modems: 
+5
+Enter the size of the waiting queue, -1 for an infinite queue: 
+10
+Number of customers left in the waiting queue= 9
+Percentage of time modems were busy 93.60
+Average wait time = 2.45
+Run simulation again, yes (or no)?: yes
+Give the length of the Simulation: 
+50
+Enter the average time between dial-in attempts: 
+0.8
+Enter the average connection time: 
+3
+Enter the number of modems: 
+5
+Enter the size of the waiting queue, -1 for an infinite queue: 
+10
+Number of customers left in the waiting queue= 3
+Percentage of time modems were busy 81.60
+Average wait time = 1.70
+Run simulation again, yes (or no)?: yes
+Give the length of the Simulation: 
+50
+Enter the average time between dial-in attempts: 
+0.5
+Enter the average connection time: 
+3
+Enter the number of modems: 
+10
+Enter the size of the waiting queue, -1 for an infinite queue: 
+10
+Number of customers left in the waiting queue= 0
+Percentage of time modems were busy 52.00
+Average wait time = 1.00
+Run simulation again, yes (or no)?: yes
+Give the length of the Simulation: 
+50
+Enter the average time between dial-in attempts: 
+0.5
+Enter the average connection time: 
+3
+Enter the number of modems: 
+5
+Enter the size of the waiting queue, -1 for an infinite queue: 
+-1
+Number of customers left in the waiting queue= 21
+Percentage of time modems were busy 92.40
+Average wait time = 7.31
+Run simulation again, yes (or no)?: no
+Simulation is complete: Summary in file
+report.txt
